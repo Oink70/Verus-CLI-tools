@@ -205,6 +205,5 @@ cp ${SCRIPT_PATH}/verus-cli/verus ${VERUS}
 cd ~/.komodo/VRSC
 
 echo "restart your Verus & PBaaS chains manually..."
-if 
 
 #EOF
